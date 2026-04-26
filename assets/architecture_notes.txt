@@ -1,0 +1,18 @@
+Scoring Logic:
+
+The candidate answer is evaluated using Gemini AI based on:
+
+1. Concept Clarity
+2. Practical Experience
+3. Technical Accuracy
+4. Real-world Application
+5. Problem-solving Ability
+
+Each response receives:
+
+Score: 1–10
+
+Feedback:
+Short explanation of strengths and improvement areas.
+
+This creates a realistic skill validation system beyond resume keyword matching.
